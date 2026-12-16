@@ -12,3 +12,6 @@ data/index/
 src/agent_learning.egg-info
 week04/.rag_cache.json
 *.rag_cache.json
+
+# 本地对照阅读，不纳入本仓库
+learn-claude-code/
